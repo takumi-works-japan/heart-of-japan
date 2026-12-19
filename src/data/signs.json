@@ -42,7 +42,7 @@
       "If the noren is not hanging outside, assume the shop is closed."
     ],
     "tip": "支度中 (shitakuchū) means the same thing. 定休日 (teikyūbi) means the shop's regular closing day.",
-    "related": ["honjitsu-kashikiri"]
+    "related": ["honjitsu-kashikiri", "shokken"]
   },
   {
     "slug": "honjitsu-kashikiri",
@@ -132,7 +132,7 @@
       "Near priority seats, some railway companies ask passengers to turn their phones off when the train is crowded. Follow the signs in each car."
     ],
     "tip": "A gentle どうぞ (dōzo, \"please, go ahead\") with a small gesture is all you need to offer your seat.",
-    "related": ["josei-senyosha"]
+    "related": ["josei-senyosha", "kakekomi-josha"]
   },
   {
     "slug": "josei-senyosha",
@@ -223,6 +223,77 @@
       "In homes and inns, change into the toilet slippers at the door, and leave them there when you go out."
     ],
     "tip": "Fun fact: 御手洗 is also read mitarashi, as in mitarashi dango, the sweet grilled rice dumplings said to take their name from the Mitarashi pond at Shimogamo Shrine in Kyoto.",
-    "related": ["dosoku-genkin", "chozu"]
+    "related": ["dosoku-genkin", "chozu", "moeru-gomi"]
+  },
+  {
+    "slug": "shokken",
+    "jp": "食券",
+    "kana": "しょっけん",
+    "romaji": "shokken",
+    "en": "Meal ticket: please buy one first",
+    "category": "Restaurants & shops",
+    "literal": "Food ticket",
+    "where": "On or near a ticket machine (食券機, shokkenki) just inside the door of many ramen shops, soba and udon stands, beef-bowl and curry restaurants, and staff cafeterias. Often written as 食券をお買い求めください (please buy a meal ticket) or 先に食券をお買いください (please buy your ticket first).",
+    "meaning": "Order and pay at the machine before you sit down. You hand the printed ticket to the staff instead of ordering from them.",
+    "why": [
+      "In small, busy shops the cook is often also the server and the cashier. The ticket machine takes care of ordering and payment, so the staff can keep their hands on the food and serve it hot and fast.",
+      "It also means no bill at the end. When you finish, you can simply stand up, say thank you and leave, which keeps the counter free for the next guest waiting outside."
+    ],
+    "todo": [
+      "Look for the machine near the entrance before you take a seat.",
+      "Insert money first (or touch your IC card, if the machine accepts it), then press the button for your dish. Many machines have photos, and some have an English button.",
+      "Payment options differ from shop to shop and even from machine to machine. Many accept only cash, some take only smaller bills, and some take IC cards such as Suica. Check the labels by the slots.",
+      "Take your ticket and your change, then hand the ticket to the staff or place it on the counter when you sit down. They may ask about options such as noodle firmness or portion size.",
+      "If you are unsure, step aside to let others use the machine, or ask the staff for help. A simple \"Sumimasen\" is enough."
+    ],
+    "tip": "Buttons with a red light or 売切 (urikire) mean \"sold out\". Toppings and drinks are usually separate buttons, so buy them at the same time.",
+    "related": ["junbichu", "honjitsu-kashikiri"]
+  },
+  {
+    "slug": "moeru-gomi",
+    "jp": "燃えるごみ",
+    "kana": "もえるごみ",
+    "romaji": "moeru gomi",
+    "en": "Burnable garbage",
+    "category": "Everyday",
+    "literal": "Garbage that burns",
+    "where": "On trash bins in stations, convenience stores, hotels and rental apartments, and on neighborhood garbage collection points. You may also see 可燃ごみ (kanen gomi) or 燃やすごみ (moyasu gomi), which mean the same thing. It usually sits next to bins for 燃えないごみ (moenai gomi, non-burnable), ペットボトル (PET bottles) and びん・缶 (bottles and cans).",
+    "meaning": "This bin is for trash that will be burned, such as paper scraps, tissues and food waste. Other kinds of trash go in their own bins.",
+    "why": [
+      "Garbage in Japan is collected and processed by each city, town or ward. Sorting at the source lets it be burned, recycled or buried in the right way, and keeps recyclable bottles and cans out of the incinerator.",
+      "Because each municipality sets its own rules, the categories really do differ from place to place. An item that is \"burnable\" in one city, such as some plastics, may need to go in a different bin in another. Sorting carefully is a small way of respecting the work of the people who handle it next."
+    ],
+    "todo": [
+      "Read all the labels before you drop anything in. Bins are often lined up side by side, each with its own category.",
+      "Empty drinks before throwing away bottles and cans. PET bottles often go in their own bin, and some bins ask you to remove the cap and label.",
+      "Public bins are not common in Japan, so carry a small bag and take your trash back to your hotel if you cannot find one.",
+      "At convenience stores, bins are generally meant for items bought there. If unsure, ask, or keep your trash with you.",
+      "If you are staying in a rental apartment, follow the sorting guide and collection days left by your host. Rules and days vary by area."
+    ],
+    "tip": "Watch for 燃えない (moenai, \"does not burn\"). It looks very similar to 燃える (moeru, \"burns\"), but means the opposite.",
+    "related": ["otearai"]
+  },
+  {
+    "slug": "kakekomi-josha",
+    "jp": "駆け込み乗車はおやめください",
+    "kana": "かけこみじょうしゃはおやめください",
+    "romaji": "kakekomi jōsha wa oyame kudasai",
+    "en": "Please do not rush onto the train",
+    "category": "Trains & transport",
+    "literal": "Running-in boarding: please refrain",
+    "where": "On posters at station platforms and stairways, and in announcements just before the doors close, especially in busy city stations.",
+    "meaning": "Do not run for a train whose doors are closing. Wait for the next one.",
+    "why": [
+      "A bag, an arm or a foot caught in closing doors can cause real injuries, and people can fall on crowded stairs while running. Railway companies and fire departments regularly warn about accidents of this kind.",
+      "Japanese trains run to tight, carefully planned timetables. When the doors have to reopen for someone who rushed in, the train is held back, and on busy lines a short delay can ripple through the trains behind it and affect many other passengers."
+    ],
+    "todo": [
+      "When you hear the departure melody or bell, or an announcement that the doors are closing, stop and wait for the next train.",
+      "Do not push a bag, umbrella or hand into closing doors to stop them.",
+      "Walk, do not run, on platforms and stairs, and stand behind the yellow tactile line while you wait.",
+      "In big cities, trains on many lines come every few minutes. Checking the platform display will usually show that the next one is close."
+    ],
+    "tip": "The short tune you hear on many platforms before departure is called a hassha merodī (発車メロディー, departure melody). It means \"the doors will close soon,\" not \"hurry.\"",
+    "related": ["yusenseki", "josei-senyosha"]
   }
 ]
