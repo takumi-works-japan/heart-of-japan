@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://takumi-works-japan.github.io/heart-of-japan/sitemap.xml

@@ -1,0 +1,228 @@
+[
+  {
+    "slug": "dosoku-genkin",
+    "jp": "土足厳禁",
+    "kana": "どそくげんきん",
+    "romaji": "dosoku genkin",
+    "en": "No outdoor shoes beyond this point",
+    "category": "Homes, inns & temples",
+    "literal": "Outdoor footwear: strictly forbidden",
+    "where": "At the entrance (genkan) of homes, ryokan inns, temple halls, some restaurants with tatami rooms, schools, clinics and fitting rooms.",
+    "meaning": "Take your shoes off here. The floor beyond this sign is for socks, slippers or bare feet only.",
+    "why": [
+      "In Japan, the floor is a place to live on, not just walk across. People sit on it, eat at low tables, and sleep on futons laid directly on tatami mats.",
+      "The genkan, the small step-down entrance, is the line between soto (outside) and uchi (inside). Leaving the dust of the street at that line is a way of caring for the people who live, pray or work beyond it."
+    ],
+    "todo": [
+      "Step out of your shoes and directly up onto the raised floor. Try not to stand on the lower entrance area in your socks.",
+      "Leave your shoes neatly, toes pointing toward the door, or put them in the shoe locker or rack if there is one.",
+      "Put on the slippers provided, if any. Take them off again before stepping onto tatami.",
+      "Use the separate toilet slippers only inside the toilet, and leave them there."
+    ],
+    "tip": "Wear clean socks without holes, and shoes that slip on and off easily. You will take them off more often than you expect.",
+    "related": ["chozu", "otearai"]
+  },
+  {
+    "slug": "junbichu",
+    "jp": "準備中",
+    "kana": "じゅんびちゅう",
+    "romaji": "junbichū",
+    "en": "Closed — preparing for the next opening",
+    "category": "Restaurants & shops",
+    "literal": "In preparation",
+    "where": "Hung on the door of restaurants and small shops, often on the back of a card that says 営業中 (eigyōchū, open).",
+    "meaning": "The shop is not open right now. Many restaurants close between lunch and dinner, often from around 2–3 pm until 5 pm.",
+    "why": [
+      "Many Japanese kitchens make things from scratch every day: simmering dashi broth, cutting fish, cooking rice for the evening. The break between services is when that work, and a short rest for the staff, happens.",
+      "Watch the noren, the fabric curtain over the doorway. In many traditional shops the noren is hung out when they open and taken inside when they close."
+    ],
+    "todo": [
+      "Do not go in, even if the door is open and you can see staff inside.",
+      "Look for the opening hours, written as 営業時間 (eigyō jikan), and come back later.",
+      "If the noren is not hanging outside, assume the shop is closed."
+    ],
+    "tip": "支度中 (shitakuchū) means the same thing. 定休日 (teikyūbi) means the shop's regular closing day.",
+    "related": ["honjitsu-kashikiri"]
+  },
+  {
+    "slug": "honjitsu-kashikiri",
+    "jp": "本日貸切",
+    "kana": "ほんじつかしきり",
+    "romaji": "honjitsu kashikiri",
+    "en": "Reserved for a private party today",
+    "category": "Restaurants & shops",
+    "literal": "Today: rented out entirely",
+    "where": "On the doors of izakaya, bars and small restaurants. Sometimes with a time, such as 18:00〜.",
+    "meaning": "The whole place has been booked by one group. The shop is not open to other guests today, or during the time shown.",
+    "why": [
+      "Many small izakaya have only a dozen seats. Company year-end parties, neighborhood groups and family celebrations often book the whole room.",
+      "For these shops, looking after their regular local guests is part of their place in the community, and a private booking is a promise to that group."
+    ],
+    "todo": [
+      "Please do not ask to squeeze in. The answer will almost always be a polite no.",
+      "Check if a time is written on the sign. The shop may be open before or after it.",
+      "Try another day. Year-end (December) is the busiest season for private parties."
+    ],
+    "tip": "貸切 (kashikiri) alone also appears on buses, onsen baths and boats. It always means \"reserved for one group\".",
+    "related": ["junbichu"]
+  },
+  {
+    "slug": "kankeisha-igai-tachiiri-kinshi",
+    "jp": "関係者以外立入禁止",
+    "kana": "かんけいしゃいがいたちいりきんし",
+    "romaji": "kankeisha igai tachiiri kinshi",
+    "en": "Staff only — no entry for the public",
+    "category": "Streets & sightseeing",
+    "literal": "No entry for anyone except those concerned",
+    "where": "Back doors, kitchens, parts of temple and shrine grounds, farms, building sites, and private lanes in historic neighborhoods.",
+    "meaning": "Only people who work or live here may go in. Visitors should not enter.",
+    "why": [
+      "Many of Japan's most beautiful places are also someone's home, workplace or place of prayer. The quiet lane you want to photograph may be the way a family walks to the station every morning.",
+      "In some historic districts, residents have put up signs like this after visitors walked into private lanes and gardens. The sign is not unwelcoming. It is asking you to help keep daily life possible in these places."
+    ],
+    "todo": [
+      "Do not go past the sign, even for a quick photo.",
+      "Respect ropes, bamboo fences and small barriers too. In Japan, even a simple rope across a path means \"please don't enter\".",
+      "Enjoy the view from the public side."
+    ],
+    "tip": "立入禁止 (tachiiri kinshi) alone simply means \"Keep out\".",
+    "related": ["satsuei-kinshi"]
+  },
+  {
+    "slug": "satsuei-kinshi",
+    "jp": "撮影禁止",
+    "kana": "さつえいきんし",
+    "romaji": "satsuei kinshi",
+    "en": "No photography",
+    "category": "Streets & sightseeing",
+    "literal": "Photographing: prohibited",
+    "where": "Inside temple halls, museums, galleries, some shops and gardens, and at certain festivals and ceremonies.",
+    "meaning": "Please do not take photos or videos here.",
+    "why": [
+      "In a temple hall, the Buddhist statues are not exhibits. They are objects of prayer, and people come to stand before them in quiet.",
+      "Camera flashes can fade centuries-old pigments and gold leaf.",
+      "Japan places weight on each person's right to their own image. Taking photos of people, especially maiko, geiko and children, without asking is seen as intrusive."
+    ],
+    "todo": [
+      "Put your camera and phone away where you see this sign.",
+      "When unsure, ask: 写真を撮ってもいいですか？ (Shashin o totte mo ii desu ka?) — \"May I take a photo?\"",
+      "Never photograph people up close without their consent."
+    ],
+    "tip": "フラッシュ禁止 (furasshu kinshi) means \"no flash\". 撮影可 (satsuei ka) means \"photos allowed\".",
+    "related": ["kankeisha-igai-tachiiri-kinshi"]
+  },
+  {
+    "slug": "yusenseki",
+    "jp": "優先席",
+    "kana": "ゆうせんせき",
+    "romaji": "yūsenseki",
+    "en": "Priority seats",
+    "category": "Trains & transport",
+    "literal": "Priority seats",
+    "where": "At the ends of train cars and at the front of buses, usually marked with a different seat color and symbols.",
+    "meaning": "These seats are for older people, people with disabilities or injuries, pregnant women, and people with small children.",
+    "why": [
+      "On crowded trains, these seats can make a real difference to someone's day.",
+      "Not every need is visible. Some passengers carry a red tag with a white cross and heart (the Help Mark), or a pink maternity badge, to quietly show that they may need a seat."
+    ],
+    "todo": [
+      "You may sit if the seats are empty, but give your seat up as soon as someone who needs it boards.",
+      "Watch for the Help Mark and maternity badges.",
+      "Set your phone to silent mode (マナーモード, manā mōdo) and avoid phone calls on trains in general.",
+      "Near priority seats, some railway companies ask passengers to turn their phones off when the train is crowded. Follow the signs in each car."
+    ],
+    "tip": "A gentle どうぞ (dōzo, \"please, go ahead\") with a small gesture is all you need to offer your seat.",
+    "related": ["josei-senyosha"]
+  },
+  {
+    "slug": "josei-senyosha",
+    "jp": "女性専用車",
+    "kana": "じょせいせんようしゃ",
+    "romaji": "josei sen'yōsha",
+    "en": "Women-only car",
+    "category": "Trains & transport",
+    "literal": "Car exclusively for women",
+    "where": "On many train and subway lines in big cities such as Tokyo and Osaka. Look for pink signs on the platform floor and on the car itself.",
+    "meaning": "During the times shown, this car is reserved for women. Usually this means weekday morning rush hours. Outside those times, anyone may ride.",
+    "why": [
+      "Rush-hour trains in Japan's cities are packed tightly. Women-only cars were introduced to give women a safer, calmer space at the most crowded times."
+    ],
+    "todo": [
+      "Check the platform sign for the hours. These vary by railway company and line.",
+      "Elementary-school-age children, passengers with disabilities and their caregivers can usually ride too. The exact rules vary by company.",
+      "If you get on by mistake, there is no need to panic. Simply move to another car at the next station."
+    ],
+    "tip": "女性専用 (josei sen'yō) on its own means \"women only\" and also appears on some hotel floors, lounges and capsule hotels.",
+    "related": ["yusenseki"]
+  },
+  {
+    "slug": "chozu",
+    "jp": "手水",
+    "kana": "ちょうず",
+    "romaji": "chōzu",
+    "en": "Purification water at shrines and temples",
+    "category": "Shrines & temples",
+    "literal": "Hand water",
+    "where": "Near the entrance of almost every shrine and many temples: a stone basin of running water, often under a small roof called the chōzuya (手水舎).",
+    "meaning": "Rinse your hands and mouth here before you go to pray.",
+    "why": [
+      "In Shinto, purity matters. Before approaching the kami (the spirits honored at a shrine), people cleanse themselves, a small echo of misogi, the ritual washing in rivers and the sea.",
+      "It is less about dirt than about the heart: a moment to set aside the noise of the day before you pray."
+    ],
+    "todo": [
+      "Hold the ladle in your right hand, scoop water and rinse your left hand.",
+      "Switch hands and rinse your right hand.",
+      "Take the ladle in your right hand again, pour a little water into your cupped left hand, and rinse your mouth. Never touch the ladle to your lips. Spit quietly beside the basin, not into it.",
+      "Rinse your left hand once more.",
+      "Tilt the ladle upright so the last water runs down and cleans the handle, then put it back. Try to do all of this with one scoop of water."
+    ],
+    "tip": "Since 2020 some shrines have removed the ladles and offer running water instead. In that case, simply rinse your hands under the flow.",
+    "related": ["dosoku-genkin"]
+  },
+  {
+    "slug": "irezumi-okotowari",
+    "jp": "刺青・タトゥーお断り",
+    "kana": "いれずみ・タトゥーおことわり",
+    "romaji": "irezumi / tatū okotowari",
+    "en": "Guests with tattoos are not admitted",
+    "category": "Baths & onsen",
+    "literal": "Tattoos: we must decline",
+    "where": "At the entrance of many onsen (hot springs), sentō (public baths), gyms, pools and some beaches.",
+    "meaning": "This facility does not admit people with visible tattoos.",
+    "why": [
+      "Tattooing has a long and artistic history in Japan. In modern times, however, large tattoos became associated with organized crime, and many people still feel uneasy around them.",
+      "Bathing in Japan is shared and unclothed. Facilities want every guest to feel relaxed, so many keep a simple rule for everyone. It is not a judgment about you as a person."
+    ],
+    "todo": [
+      "Check the facility's rules before you go.",
+      "Some places allow small tattoos if you cover them with a skin-colored patch or sticker. Ask politely at the front desk.",
+      "Look for onsen that call themselves tattoo-friendly, or book a private bath (貸切風呂, kashikiri-buro) where you can bathe on your own.",
+      "If the answer is no, please accept it calmly. Staff are following their facility's rules."
+    ],
+    "tip": "お断り (okotowari) is a polite word for refusing. You will also see ペットお断り (no pets) and 撮影お断り (no photos).",
+    "related": ["dosoku-genkin"]
+  },
+  {
+    "slug": "otearai",
+    "jp": "お手洗い",
+    "kana": "おてあらい",
+    "romaji": "otearai",
+    "en": "Restroom",
+    "category": "Everyday",
+    "literal": "Honorable hand-washing (place)",
+    "where": "Everywhere: stations, department stores, restaurants and parks. Also written 御手洗い, トイレ (toire) or 化粧室 (keshōshitsu).",
+    "meaning": "The toilets. Look for 男 (men, often in blue) and 女 (women, often in red).",
+    "why": [
+      "Japanese is full of gentle, indirect words, and the restroom is called by the polite act of washing your hands.",
+      "Public toilets in Japan are famous for being clean. That is not only thanks to cleaning staff. Everyone shares the small habit of leaving the space as they found it."
+    ],
+    "todo": [
+      "To flush, look for 流す (nagasu), or for 大 (big flush) and 小 (small flush). Some toilets flush automatically with a sensor.",
+      "If you press a bidet button by mistake, press 止 (tomeru, stop).",
+      "Put only toilet paper in the toilet. Use the small bin (汚物入れ, obutsu-ire) for anything else.",
+      "In homes and inns, change into the toilet slippers at the door, and leave them there when you go out."
+    ],
+    "tip": "Fun fact: 御手洗 is also read mitarashi, as in mitarashi dango, the sweet grilled rice dumplings said to take their name from the Mitarashi pond at Shimogamo Shrine in Kyoto.",
+    "related": ["dosoku-genkin", "chozu"]
+  }
+]
