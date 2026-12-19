@@ -9,6 +9,7 @@ const SRC = join(ROOT, 'src');
 const OUT = join(ROOT, 'docs');
 const SITE = 'https://takumi-works-japan.github.io/heart-of-japan';
 const BRAND = 'The Heart of Japan';
+const GUMROAD = 'https://takumiworksjapan.gumroad.com/l/kanji-heart-vol1';
 
 const signs = JSON.parse(readFileSync(join(SRC, 'data/signs.json'), 'utf8'));
 const seasons = JSON.parse(readFileSync(join(SRC, 'data/seasons.json'), 'utf8'));
@@ -105,8 +106,10 @@ ${seasonWidget}
 <div class="grid">${signs.slice(0, 6).map(s => signCard(s, '.')).join('\n')}</div>
 <p><a href="./signs/">Search all signs →</a></p>
 
+<p class="eyebrow">New · printable workbook</p>
+<div class="soon"><h3>Kanji of the Japanese Heart, Vol. 1</h3><p>Twenty characters that hold the Japanese way of thinking: 和 (harmony), 間 (the space between), 縁 (the ties that bind us), 侘 and 寂 (wabi-sabi) and more. Each with its story, everyday words, and calligraphy practice grids. 24 pages, US Letter and A4.</p><p><a href="${GUMROAD}">Get the PDF workbook — $9 →</a></p></div>
+
 <p class="eyebrow">Coming soon</p>
-<div class="soon"><h3>Kanji of the Japanese Heart</h3><p>A printable workbook of the characters that hold the Japanese way of thinking: 和 (harmony), 間 (the space between), 縁 (the ties that bind us) and more, each with its story and calligraphy practice sheets.</p></div>
 <div class="soon"><h3>47 Prefectures × Seasons × Craft</h3><p>One page for every prefecture: its master crafts, local customs and the best moment of each season to visit. For your second trip, and your third.</p></div>`
 });
 
