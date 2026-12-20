@@ -20,7 +20,10 @@
       "Use the separate toilet slippers only inside the toilet, and leave them there."
     ],
     "tip": "Wear clean socks without holes, and shoes that slip on and off easily. You will take them off more often than you expect.",
-    "related": ["chozu", "otearai"]
+    "related": [
+      "chozu",
+      "otearai"
+    ]
   },
   {
     "slug": "junbichu",
@@ -42,7 +45,10 @@
       "If the noren is not hanging outside, assume the shop is closed."
     ],
     "tip": "支度中 (shitakuchū) means the same thing. 定休日 (teikyūbi) means the shop's regular closing day.",
-    "related": ["honjitsu-kashikiri", "shokken"]
+    "related": [
+      "honjitsu-kashikiri",
+      "shokken"
+    ]
   },
   {
     "slug": "honjitsu-kashikiri",
@@ -64,7 +70,9 @@
       "Try another day. Year-end (December) is the busiest season for private parties."
     ],
     "tip": "貸切 (kashikiri) alone also appears on buses, onsen baths and boats. It always means \"reserved for one group\".",
-    "related": ["junbichu"]
+    "related": [
+      "junbichu"
+    ]
   },
   {
     "slug": "kankeisha-igai-tachiiri-kinshi",
@@ -86,7 +94,9 @@
       "Enjoy the view from the public side."
     ],
     "tip": "立入禁止 (tachiiri kinshi) alone simply means \"Keep out\".",
-    "related": ["satsuei-kinshi"]
+    "related": [
+      "satsuei-kinshi"
+    ]
   },
   {
     "slug": "satsuei-kinshi",
@@ -109,7 +119,9 @@
       "Never photograph people up close without their consent."
     ],
     "tip": "フラッシュ禁止 (furasshu kinshi) means \"no flash\". 撮影可 (satsuei ka) means \"photos allowed\".",
-    "related": ["kankeisha-igai-tachiiri-kinshi"]
+    "related": [
+      "kankeisha-igai-tachiiri-kinshi"
+    ]
   },
   {
     "slug": "yusenseki",
@@ -132,7 +144,10 @@
       "Near priority seats, some railway companies ask passengers to turn their phones off when the train is crowded. Follow the signs in each car."
     ],
     "tip": "A gentle どうぞ (dōzo, \"please, go ahead\") with a small gesture is all you need to offer your seat.",
-    "related": ["josei-senyosha", "kakekomi-josha"]
+    "related": [
+      "josei-senyosha",
+      "kakekomi-josha"
+    ]
   },
   {
     "slug": "josei-senyosha",
@@ -153,7 +168,9 @@
       "If you get on by mistake, there is no need to panic. Simply move to another car at the next station."
     ],
     "tip": "女性専用 (josei sen'yō) on its own means \"women only\" and also appears on some hotel floors, lounges and capsule hotels.",
-    "related": ["yusenseki"]
+    "related": [
+      "yusenseki"
+    ]
   },
   {
     "slug": "chozu",
@@ -177,7 +194,9 @@
       "Tilt the ladle upright so the last water runs down and cleans the handle, then put it back. Try to do all of this with one scoop of water."
     ],
     "tip": "Since 2020 some shrines have removed the ladles and offer running water instead. In that case, simply rinse your hands under the flow.",
-    "related": ["dosoku-genkin"]
+    "related": [
+      "dosoku-genkin"
+    ]
   },
   {
     "slug": "irezumi-okotowari",
@@ -200,7 +219,10 @@
       "If the answer is no, please accept it calmly. Staff are following their facility's rules."
     ],
     "tip": "お断り (okotowari) is a polite word for refusing. You will also see ペットお断り (no pets) and 撮影お断り (no photos).",
-    "related": ["dosoku-genkin"]
+    "related": [
+      "dosoku-genkin",
+      "kakeyu"
+    ]
   },
   {
     "slug": "otearai",
@@ -223,7 +245,11 @@
       "In homes and inns, change into the toilet slippers at the door, and leave them there when you go out."
     ],
     "tip": "Fun fact: 御手洗 is also read mitarashi, as in mitarashi dango, the sweet grilled rice dumplings said to take their name from the Mitarashi pond at Shimogamo Shrine in Kyoto.",
-    "related": ["dosoku-genkin", "chozu", "moeru-gomi"]
+    "related": [
+      "dosoku-genkin",
+      "chozu",
+      "moeru-gomi"
+    ]
   },
   {
     "slug": "shokken",
@@ -247,7 +273,11 @@
       "If you are unsure, step aside to let others use the machine, or ask the staff for help. A simple \"Sumimasen\" is enough."
     ],
     "tip": "Buttons with a red light or 売切 (urikire) mean \"sold out\". Toppings and drinks are usually separate buttons, so buy them at the same time.",
-    "related": ["junbichu", "honjitsu-kashikiri"]
+    "related": [
+      "junbichu",
+      "honjitsu-kashikiri",
+      "genkin-nomi"
+    ]
   },
   {
     "slug": "moeru-gomi",
@@ -271,7 +301,9 @@
       "If you are staying in a rental apartment, follow the sorting guide and collection days left by your host. Rules and days vary by area."
     ],
     "tip": "Watch for 燃えない (moenai, \"does not burn\"). It looks very similar to 燃える (moeru, \"burns\"), but means the opposite.",
-    "related": ["otearai"]
+    "related": [
+      "otearai"
+    ]
   },
   {
     "slug": "kakekomi-josha",
@@ -294,6 +326,88 @@
       "In big cities, trains on many lines come every few minutes. Checking the platform display will usually show that the next one is close."
     ],
     "tip": "The short tune you hear on many platforms before departure is called a hassha merodī (発車メロディー, departure melody). It means \"the doors will close soon,\" not \"hurry.\"",
-    "related": ["yusenseki", "josei-senyosha"]
+    "related": [
+      "yusenseki",
+      "josei-senyosha",
+      "escalator-tachidomatte"
+    ]
+  },
+  {
+    "slug": "kakeyu",
+    "jp": "かけ湯",
+    "kana": "かけゆ",
+    "romaji": "kakeyu",
+    "en": "Pour hot water over yourself before entering",
+    "category": "Baths & onsen",
+    "literal": "Poured hot water",
+    "where": "In onsen (hot springs), sentō (public baths) and hotel baths, on a sign beside a small basin or trough of hot water near the entrance to the main bath. You may also see かけ湯をしてからお入りください (please do kakeyu before getting in).",
+    "meaning": "Before you step into the shared bath, scoop some hot water and pour it over your body.",
+    "why": [
+      "The bath water is shared by everyone. Rinsing first keeps sweat and dust out of it, so the water stays clean and pleasant for the next person. In many baths you are also expected to wash fully at the shower stations before getting in.",
+      "Hot spring water can be hotter, and richer in minerals, than a bath at home. Pouring it over yourself first lets your body get used to the heat. Bath guides commonly suggest starting with your feet and moving up toward your body, a few scoops at a time."
+    ],
+    "todo": [
+      "Use the wooden or plastic scoop by the basin, and pour the water over your body a few times, starting from your feet.",
+      "If there are shower stations, wash your body there as well before entering the bath. Sit on the stool and keep the spray away from your neighbors.",
+      "Keep your towel out of the bath water. Many people fold it and rest it on their head or leave it at the side.",
+      "Rules differ a little between facilities, so follow any signs or staff instructions at the bath you visit."
+    ],
+    "tip": "湯 (yu) means hot water, and you will see it everywhere at baths. The curtain at the entrance often shows ゆ in large letters, and 男湯 (otoko-yu) and 女湯 (onna-yu) mark the men's and women's baths.",
+    "related": [
+      "irezumi-okotowari",
+      "dosoku-genkin"
+    ]
+  },
+  {
+    "slug": "genkin-nomi",
+    "jp": "現金のみ",
+    "kana": "げんきんのみ",
+    "romaji": "genkin nomi",
+    "en": "Cash only",
+    "category": "Restaurants & shops",
+    "literal": "Cash only",
+    "where": "At the entrance or register of small restaurants, family-run shops, food stalls, some temples and shrines (for offerings, charms and stamp books), and coin lockers or ticket machines. You may also see 現金のみのお取り扱い (we handle cash only) or カード不可 (cards not accepted).",
+    "meaning": "This place takes cash only. Credit cards, IC transit cards and phone payments cannot be used here.",
+    "why": [
+      "Card and cashless payments are spreading quickly in Japan, but many small businesses still work with cash. Card payments come with fees and equipment costs, which can weigh more heavily on a small shop or a stall run by one family.",
+      "Cash also has a long, trusted place in everyday Japanese life. Paying in cash at these places is simply part of how they have always run, not a sign of distrust toward visitors."
+    ],
+    "todo": [
+      "Carry some yen in cash, including coins, especially when you plan to visit small restaurants, markets, temples or the countryside.",
+      "Look for the sign at the door, or ask before you order: カードは使えますか? (kādo wa tsukaemasu ka?, \"Can I use a card?\").",
+      "Many convenience store ATMs accept cards issued abroad. Fees and limits depend on the ATM and your bank, so check before you travel.",
+      "The opposite sign also exists: 現金不可 or キャッシュレスのみ means cash is NOT accepted, which is becoming more common at some newer shops and venues."
+    ],
+    "tip": "In Japan, cash is often placed on a small tray (カルトン, karuton) at the register instead of handed over directly. Put your money on the tray, and your change will usually come back the same way.",
+    "related": [
+      "shokken",
+      "junbichu"
+    ]
+  },
+  {
+    "slug": "escalator-tachidomatte",
+    "jp": "エスカレーターでは歩かず立ち止まって",
+    "kana": "えすかれーたーではあるかずたちどまって",
+    "romaji": "esukarētā de wa arukazu tachidomatte",
+    "en": "Do not walk on the escalator; stand still",
+    "category": "Trains & transport",
+    "literal": "On the escalator: without walking, stand still",
+    "where": "On posters and stickers at station escalators, in department stores and airports, and in announcements. The exact wording varies, for example エスカレーターでは立ち止まりましょう (let's stand still on escalators).",
+    "meaning": "Stand still on the escalator, holding the handrail. Do not walk or run up or down it.",
+    "why": [
+      "Walking on escalators can cause falls and collisions, and people who are older, carrying luggage, or have a condition that lets them hold the rail on only one side can be put at risk when others rush past. Railway companies and other escalator operators run campaigns asking everyone to stand still for safety.",
+      "Some local governments have made it a rule. Saitama Prefecture (from 2021) and the city of Nagoya (from 2023) have ordinances asking escalator users to stand still. Elsewhere it is a request rather than a law, but the reason is the same."
+    ],
+    "todo": [
+      "Stand still and hold the handrail. Keep children and luggage close to you.",
+      "If you are in a hurry, use the stairs instead of walking on the escalator.",
+      "You will often see people leaving one side open for walkers, a widely observed custom (often on the left in Tokyo and on the right in Osaka). Official signs, however, ask people to stand on both sides, so it is fine to do so.",
+      "With a big suitcase, consider the elevator (エレベーター, erebētā) if there is one."
+    ],
+    "tip": "Many signs add 手すりにおつかまりください (tesuri ni otsukamari kudasai), \"please hold the handrail.\" 手すり (tesuri) is the handrail.",
+    "related": [
+      "kakekomi-josha",
+      "yusenseki"
+    ]
   }
 ]
