@@ -1,0 +1,22 @@
+[
+  { "k": "和", "name": "wa", "title": "Harmony — and Japan itself", "hook": "The same character means \"harmony\" and \"Japan\": 和食 is Japanese food, 和室 a Japanese room." },
+  { "k": "心", "name": "kokoro", "title": "Heart, mind and spirit", "hook": "In Japanese, heart and mind are one word. A gift made 心を込めて, \"with the heart put in\", is worth more than an expensive one." },
+  { "k": "間", "name": "ma", "title": "The space between", "hook": "Ma is the pause that gives meaning: the silence between notes, the empty space that lets a room breathe." },
+  { "k": "縁", "name": "en", "title": "The ties that bind us", "hook": "Why do people offer a 5-yen coin at shrines? 五円 (go-en) sounds like ご縁 (go-en): a good connection." },
+  { "k": "道", "name": "dō", "title": "The way", "hook": "Tea, calligraphy, flowers, judo: in Japan many arts are a \"way\", a path you walk for life." },
+  { "k": "粋", "name": "iki", "title": "Quiet, unpretentious style", "hook": "Edo-era chic: a plain kimono with a beautiful silk lining hidden inside." },
+  { "k": "侘", "name": "wabi", "title": "Beauty in simplicity", "hook": "Wabi began as a word for loneliness, and became an appreciation of the quiet and humble." },
+  { "k": "寂", "name": "sabi", "title": "The beauty of age", "hook": "Moss on a stone lantern, the patina of an old kettle: the beauty only time can give." },
+  { "k": "礼", "name": "rei", "title": "Courtesy and the bow", "hook": "Japanese classes begin with 起立、礼: \"Stand up. Bow.\"" },
+  { "k": "恩", "name": "on", "title": "A kindness you carry", "hook": "On is a kindness you received and carry until you can return it. Returning it is 恩返し (ongaeshi)." },
+  { "k": "結", "name": "musubi", "title": "Tying together", "hook": "Gift cords, shrine fortunes tied to branches, and the rice ball おむすび all share one idea: tying with care." },
+  { "k": "匠", "name": "takumi", "title": "The master craftsman", "hook": "A takumi spends a lifetime refining one craft. Japan has more than 240 officially designated traditional crafts." },
+  { "k": "誠", "name": "makoto", "title": "Sincerity", "hook": "Words (言) carried through to completion (成): saying what you mean, and doing what you say." },
+  { "k": "品", "name": "hin", "title": "Grace and refinement", "hook": "To be 上品 (jōhin), elegant, is about restraint: speaking softly, eating neatly, never boasting." },
+  { "k": "季", "name": "ki", "title": "Season", "hook": "Every traditional haiku carries a 季語 (kigo), a season word, so you know when the poem breathes." },
+  { "k": "旬", "name": "shun", "title": "Food at its moment", "hook": "Shun is the brief moment when an ingredient is at its very best. Japanese menus change with it." },
+  { "k": "無", "name": "mu", "title": "Nothing — and everything", "hook": "無事 (buji), \"without incident\", is one of the kindest words in Japanese: safe and sound." },
+  { "k": "気", "name": "ki", "title": "Energy, spirit, atmosphere", "hook": "気配り (kikubari): spreading your attention so that everyone around you is comfortable." },
+  { "k": "謝", "name": "sha", "title": "Thanks and apology in one", "hook": "One character means both \"thank you\" and \"sorry\", which is why すみません works for both." },
+  { "k": "静", "name": "shizuka", "title": "Stillness", "hook": "The quiet on Japanese trains is not coldness. It is consideration for people resting." }
+]

@@ -1,6 +1,6 @@
 // Builds the static site from src/ into docs/ (served by GitHub Pages).
 // Usage: node scripts/build.mjs
-import { readFileSync, writeFileSync, mkdirSync, rmSync, cpSync } from 'node:fs';
+import { readFileSync, writeFileSync, mkdirSync, rmSync, cpSync, existsSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
@@ -84,6 +84,8 @@ mkdirSync(OUT, { recursive: true });
 cpSync(join(SRC, 'assets'), join(OUT, 'assets'), { recursive: true });
 writeFileSync(join(OUT, 'assets/seasons.json'), JSON.stringify({ sekki: seasons.sekki, ko: seasons.ko }));
 writeFileSync(join(OUT, '.nojekyll'), '');
+// Instagram post packages made by scripts/social.mjs
+if (existsSync(join(ROOT, 'social'))) cpSync(join(ROOT, 'social'), join(OUT, 'social'), { recursive: true, filter: s => !s.endsWith('history.json') });
 
 // Home
 page({
