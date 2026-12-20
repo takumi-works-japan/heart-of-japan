@@ -29,6 +29,7 @@ function page({ path, title, description, body, depth }) {
 <title>${esc(title)}</title>
 <meta name="description" content="${esc(description)}">
 <link rel="canonical" href="${url}">
+<meta name="google-site-verification" content="DuBEfl_9alKYj-VsSGOoDERyS-2CcVRvjrc2zuIpphc" />
 <meta property="og:title" content="${esc(title)}">
 <meta property="og:description" content="${esc(description)}">
 <meta property="og:type" content="website">
