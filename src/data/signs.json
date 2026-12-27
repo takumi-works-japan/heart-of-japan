@@ -95,7 +95,8 @@
     ],
     "tip": "立入禁止 (tachiiri kinshi) alone simply means \"Keep out\".",
     "related": [
-      "satsuei-kinshi"
+      "satsuei-kinshi",
+      "rojo-kitsuen-kinshi"
     ]
   },
   {
@@ -195,7 +196,8 @@
     ],
     "tip": "Since 2020 some shrines have removed the ladles and offer running water instead. In that case, simply rinse your hands under the flow.",
     "related": [
-      "dosoku-genkin"
+      "dosoku-genkin",
+      "nirei-nihakushu-ichirei"
     ]
   },
   {
@@ -302,7 +304,8 @@
     ],
     "tip": "Watch for 燃えない (moenai, \"does not burn\"). It looks very similar to 燃える (moeru, \"burns\"), but means the opposite.",
     "related": [
-      "otearai"
+      "otearai",
+      "rojo-kitsuen-kinshi"
     ]
   },
   {
@@ -381,7 +384,8 @@
     "tip": "In Japan, cash is often placed on a small tray (カルトン, karuton) at the register instead of handed over directly. Put your money on the tray, and your change will usually come back the same way.",
     "related": [
       "shokken",
-      "junbichu"
+      "junbichu",
+      "menzei"
     ]
   },
   {
@@ -408,6 +412,86 @@
     "related": [
       "kakekomi-josha",
       "yusenseki"
+    ]
+  },
+  {
+    "slug": "rojo-kitsuen-kinshi",
+    "jp": "路上喫煙禁止",
+    "kana": "ろじょうきつえんきんし",
+    "romaji": "rojō kitsuen kinshi",
+    "en": "No smoking on the street",
+    "category": "Streets & sightseeing",
+    "literal": "On-the-street smoking: prohibited",
+    "where": "On sidewalk markings, posts, banners and posters, especially around big stations, shopping streets and sightseeing areas. Some signs add the amount of the fine, called 過料 (karyō).",
+    "meaning": "Do not smoke on the street here, whether walking or standing still. Smoke only in a marked smoking area.",
+    "why": [
+      "On a crowded sidewalk, a lit cigarette is carried at about the height of a child's face. Chiyoda City in central Tokyo gives this kind of danger as a reason for its rule: burns and scorched clothes, with children and wheelchair users especially at risk. Its ordinance also covers dropped cigarette ends.",
+      "Each city makes its own rule. Chiyoda bans street smoking across the whole city, with a fine of 2,000 yen. Osaka City has banned it on streets throughout the city since January 27, 2025, with a fine of 1,000 yen, and heated tobacco is included. Kyoto asks people not to smoke on the street anywhere in the city, and collects a 1,000 yen fine in certain busy areas. Rules and amounts can change, so trust the sign in front of you."
+    ],
+    "todo": [
+      "Look for a smoking area: 喫煙所 (kitsuenjo). They are often near large stations, and some shops and buildings have smoking rooms.",
+      "Do not assume heated tobacco or e-cigarettes are allowed. Which products are covered differs by city, so using the smoking area for all of them is the safe choice.",
+      "Put cigarette ends in the ashtray at the smoking area, or carry a portable ashtray (携帯灰皿, keitai haizara). Having one does not make it all right to smoke in a no-smoking street.",
+      "If a patrol officer or staff member speaks to you, put the cigarette out and follow their directions."
+    ],
+    "tip": "禁煙 (kin'en) means \"no smoking,\" and 喫煙 (kitsuen) means \"smoking.\" They look alike at a glance, so check the first character: 禁 means \"prohibited.\"",
+    "related": [
+      "kankeisha-igai-tachiiri-kinshi",
+      "satsuei-kinshi",
+      "moeru-gomi"
+    ]
+  },
+  {
+    "slug": "menzei",
+    "jp": "免税",
+    "kana": "めんぜい",
+    "romaji": "menzei",
+    "en": "Tax-free shopping for visitors",
+    "category": "Restaurants & shops",
+    "literal": "Exempt from tax",
+    "where": "At the doors and registers of department stores, electronics shops, drugstores and souvenir shops, often as 免税店 (menzeiten, tax-free shop) or in English as \"Tax-free.\"",
+    "meaning": "Eligible visitors can get back the Japanese consumption tax on things they buy here and take home. For purchases made since November 1, 2026, you pay the full price with tax first, and receive the refund after customs confirms the goods as you leave Japan.",
+    "why": [
+      "Consumption tax is meant for things used in Japan. Goods that you carry home are treated like exports, so the tax on them can be returned to you.",
+      "Until October 2026, shops took the tax off at the register. Now the refund comes only after customs has confirmed that the goods are really leaving the country. That is why you may see advice online that no longer matches what happens in the shop."
+    ],
+    "todo": [
+      "Bring your actual passport when you shop. A copy or photo is not accepted.",
+      "Check the minimum: 5,000 yen or more before tax, at the same store on the same day. The system is mainly for short-stay visitors, so ask the shop if you are not sure you are eligible.",
+      "Ask how your refund will be paid. The method, and any handling fee, depends on the shop or its refund service.",
+      "Before you leave Japan, complete the customs procedure within 90 days of the purchase, with your passport and all the goods. Do it before you check in your baggage and before security, and allow extra time.",
+      "Keep the items from one receipt together. If one is missing, the refund for that whole receipt can be lost. Food, drinks or cosmetics used up in Japan do not qualify."
+    ],
+    "tip": "Price tags often show two numbers: 税込 (zeikomi) is the price with tax, and 税抜 (zeinuki) is the price without it. At a tax-free shop you now pay the 税込 price at the register.",
+    "related": [
+      "genkin-nomi"
+    ]
+  },
+  {
+    "slug": "nirei-nihakushu-ichirei",
+    "jp": "二礼二拍手一礼",
+    "kana": "にれいにはくしゅいちれい",
+    "romaji": "nirei nihakushu ichirei",
+    "en": "Two bows, two claps, one bow",
+    "category": "Shrines & temples",
+    "literal": "Two bows, two hand-claps, one bow",
+    "where": "On a board near the offering box at Shinto shrines, often with small drawings. You may also see it written 二拝二拍手一拝 (nihai nihakushu ippai), with the same meaning.",
+    "meaning": "This is the usual way to pay your respects at a Shinto shrine: bow deeply twice, clap twice, and bow deeply once more.",
+    "why": [
+      "The bows show respect to the kami, the deity of the shrine. The Association of Shinto Shrines (Jinja Honchō) describes the clap as something offered with a sincere heart, in gratitude for the protection we receive.",
+      "The Association also explains that this basic form took shape over a long history of change, and that some shrines have their own way. At Izumo Taisha in Shimane and Usa Jingū in Ōita, visitors clap four times, not two. The sign is there so that everyone, including many Japanese visitors who are not sure, can feel at ease."
+    ],
+    "todo": [
+      "If there is a purification fountain (手水, chōzu), rinse your hands first. Then step up to the offering box and gently put in a coin. There is no set amount.",
+      "If there is a bell with a rope, ring it. Its sound is said to purify.",
+      "Bow deeply twice, bending from the waist.",
+      "Put your hands together at chest height, slide your right hand down a little, and clap twice. Line your fingers up again and take a quiet moment for your thanks or wish.",
+      "Bow deeply once more, then step aside for the next person. If the shrine's own sign shows a different way, follow that."
+    ],
+    "tip": "Clapping is for shrines. At a Buddhist temple, put your palms together quietly and bow, without clapping. A torii gate (鳥居) usually tells you that you are at a shrine, though some temples have one too.",
+    "related": [
+      "chozu",
+      "satsuei-kinshi"
     ]
   }
 ]
