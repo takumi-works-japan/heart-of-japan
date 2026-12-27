@@ -10,6 +10,9 @@ const OUT = join(ROOT, 'docs');
 const SITE = 'https://takumi-works-japan.github.io/heart-of-japan';
 const BRAND = 'The Heart of Japan';
 const GUMROAD = 'https://takumiworksjapan.gumroad.com/l/kanji-heart-vol1';
+const GUIDE = 'https://takumiworksjapan.gumroad.com/l/japan-signs-guide';
+// Set to true again when the Instagram account is restored (suspended since 2026-12-26).
+const SHOW_INSTAGRAM = false;
 
 const signs = JSON.parse(readFileSync(join(SRC, 'data/signs.json'), 'utf8'));
 const seasons = JSON.parse(readFileSync(join(SRC, 'data/seasons.json'), 'utf8'));
@@ -52,8 +55,8 @@ ${body}
 <footer class="site-foot"><div class="wrap">
   <p><b>${BRAND}</b> — understanding Japan, one sign, one season, one word at a time.</p>
   <p>We share the reasons behind Japanese customs, so you can enjoy Japan the way its people cherish it.</p>
-  <p>A new sign, season or kanji every day on Instagram: <a href="https://www.instagram.com/the.heart.of.japan/" rel="me">@the.heart.of.japan</a></p>
-  <p>© 2026 TAKUMI WORKS JAPAN · Japanese Craftsmanship for Everyday Life.</p>
+${SHOW_INSTAGRAM ? `  <p>A new sign, season or kanji every day on Instagram: <a href="https://www.instagram.com/the.heart.of.japan/" rel="me">@the.heart.of.japan</a></p>
+` : ''}  <p>© 2026 TAKUMI WORKS JAPAN · Japanese Craftsmanship for Everyday Life.</p>
 </div></footer>
 </body>
 </html>
@@ -79,6 +82,8 @@ const signCard = (s, root) => `<a class="card" href="${root}/signs/${s.slug}/" d
   <div class="r">${esc(s.romaji)}</div>
   <div class="e">${esc(s.en)}</div>
 </a>`;
+
+const guideBox = `<div class="soon"><h3>Japan Signs Pocket Guide</h3><p>Going to Japan? Take 30 signs with you, each with its meaning, the reason behind it and what to do, plus 40 more short signs and 30 phrases you can show on your screen. A PDF for your phone that works offline, with A4 and US Letter versions to print.</p><p><a href="${GUIDE}">Get the pocket guide — $6 →</a></p></div>`;
 
 rmSync(OUT, { recursive: true, force: true });
 mkdirSync(OUT, { recursive: true });
@@ -109,8 +114,9 @@ ${seasonWidget}
 <h2>Signs you will see in Japan</h2>
 <div class="grid">${signs.slice(0, 6).map(s => signCard(s, '.')).join('\n')}</div>
 <p><a href="./signs/">Search all signs →</a></p>
+${guideBox}
 
-<p class="eyebrow">New · printable workbook</p>
+<p class="eyebrow">Printable workbook</p>
 <div class="soon"><h3>Kanji of the Japanese Heart, Vol. 1</h3><p>Twenty characters that hold the Japanese way of thinking: 和 (harmony), 間 (the space between), 縁 (the ties that bind us), 侘 and 寂 (wabi-sabi) and more. Each with its story, everyday words, and calligraphy practice grids. 24 pages, US Letter and A4.</p><p><a href="${GUMROAD}">Get the PDF workbook — $9 →</a></p></div>
 
 <p class="eyebrow">Coming soon</p>
@@ -128,6 +134,7 @@ page({
 <input class="search" id="q" type="search" placeholder="e.g. 土足, shoes, closed, train…" autocomplete="off" aria-label="Search signs">
 <div class="grid" id="list">${signs.map(s => signCard(s, '..')).join('\n')}</div>
 <p class="empty" id="empty">No sign found yet. We add new signs every week.</p>
+${guideBox}
 <script>
 const q = document.getElementById('q'), cards = [...document.querySelectorAll('#list .card')], empty = document.getElementById('empty');
 q.addEventListener('input', () => {
@@ -159,6 +166,7 @@ for (const s of signs) {
 <h2>What to do</h2>
 <ol class="steps">${s.todo.map(t => `<li>${esc(t)}</li>`).join('')}</ol>
 ${s.tip ? `<p class="tip"><b>Good to know:</b> ${esc(s.tip)}</p>` : ''}
+${guideBox}
 ${related.length ? `<h2>Related signs</h2><div class="grid">${related.map(r => signCard(r, '../..')).join('')}</div>` : ''}`
   });
 }
