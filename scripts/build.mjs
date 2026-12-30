@@ -83,7 +83,7 @@ const signCard = (s, root) => `<a class="card" href="${root}/signs/${s.slug}/" d
   <div class="e">${esc(s.en)}</div>
 </a>`;
 
-const guideBox = `<div class="soon"><h3>Japan Signs Pocket Guide</h3><p>Going to Japan? Take 30 signs with you, each with its meaning, the reason behind it and what to do, plus 40 more short signs and 30 phrases you can show on your screen. A PDF for your phone that works offline, with A4 and US Letter versions to print.</p><p><a href="${GUIDE}">Get the pocket guide — $6 →</a></p></div>`;
+const guideBox = root => `<div class="soon"><h3>Japan Signs Pocket Guide</h3><p>Going to Japan? Take 30 signs with you, each with its meaning, the reason behind it and what to do, plus 40 more short signs and 30 phrases you can show on your screen. A PDF for your phone that works offline, with A4 and US Letter versions to print.</p><p><a href="${GUIDE}">Get the pocket guide — $6 →</a></p><p><a href="${root}/assets/japan-signs-free-sample.pdf">Try the free 8-page sample (PDF) →</a></p></div>`;
 
 rmSync(OUT, { recursive: true, force: true });
 mkdirSync(OUT, { recursive: true });
@@ -114,7 +114,7 @@ ${seasonWidget}
 <h2>Signs you will see in Japan</h2>
 <div class="grid">${signs.slice(0, 6).map(s => signCard(s, '.')).join('\n')}</div>
 <p><a href="./signs/">Search all signs →</a></p>
-${guideBox}
+${guideBox('.')}
 
 <p class="eyebrow">Printable workbook</p>
 <div class="soon"><h3>Kanji of the Japanese Heart, Vol. 1</h3><p>Twenty characters that hold the Japanese way of thinking: 和 (harmony), 間 (the space between), 縁 (the ties that bind us), 侘 and 寂 (wabi-sabi) and more. Each with its story, everyday words, and calligraphy practice grids. 24 pages, US Letter and A4.</p><p><a href="${GUMROAD}">Get the PDF workbook — $9 →</a></p></div>
@@ -134,7 +134,7 @@ page({
 <input class="search" id="q" type="search" placeholder="e.g. 土足, shoes, closed, train…" autocomplete="off" aria-label="Search signs">
 <div class="grid" id="list">${signs.map(s => signCard(s, '..')).join('\n')}</div>
 <p class="empty" id="empty">No sign found yet. We add new signs every week.</p>
-${guideBox}
+${guideBox('..')}
 <script>
 const q = document.getElementById('q'), cards = [...document.querySelectorAll('#list .card')], empty = document.getElementById('empty');
 q.addEventListener('input', () => {
@@ -166,7 +166,7 @@ for (const s of signs) {
 <h2>What to do</h2>
 <ol class="steps">${s.todo.map(t => `<li>${esc(t)}</li>`).join('')}</ol>
 ${s.tip ? `<p class="tip"><b>Good to know:</b> ${esc(s.tip)}</p>` : ''}
-${guideBox}
+${guideBox('../..')}
 ${related.length ? `<h2>Related signs</h2><div class="grid">${related.map(r => signCard(r, '../..')).join('')}</div>` : ''}`
   });
 }
