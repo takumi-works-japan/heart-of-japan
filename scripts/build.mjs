@@ -39,6 +39,7 @@ function page({ path, title, description, body, depth }) {
 <meta property="og:url" content="${url}">
 <link rel="stylesheet" href="${root}/assets/style.css">
 <script src="${root}/assets/seasons.js" defer></script>
+<script data-goatcounter="https://heartofjapan.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </head>
 <body>
 <header class="site-head"><div class="wrap">
@@ -83,7 +84,7 @@ const signCard = (s, root) => `<a class="card" href="${root}/signs/${s.slug}/" d
   <div class="e">${esc(s.en)}</div>
 </a>`;
 
-const guideBox = root => `<div class="soon"><h3>Japan Signs Pocket Guide</h3><p>Going to Japan? Take 30 signs with you, each with its meaning, the reason behind it and what to do, plus 40 more short signs and 30 phrases you can show on your screen. A PDF for your phone that works offline, with A4 and US Letter versions to print.</p><p><a href="${GUIDE}">Get the pocket guide — $6 →</a></p><p><a href="${root}/assets/japan-signs-free-sample.pdf">Try the free 8-page sample (PDF) →</a></p></div>`;
+const guideBox = root => `<div class="soon"><h3>Japan Signs Pocket Guide</h3><p>Going to Japan? Take 30 signs with you, each with its meaning, the reason behind it and what to do, plus 40 more short signs and 30 phrases you can show on your screen. A PDF for your phone that works offline, with A4 and US Letter versions to print.</p><p><a href="${GUIDE}" data-goatcounter-click="buy-guide">Get the pocket guide — $6 →</a></p><p><a href="${root}/assets/japan-signs-free-sample.pdf" data-goatcounter-click="free-sample-pdf">Try the free 8-page sample (PDF) →</a></p></div>`;
 
 rmSync(OUT, { recursive: true, force: true });
 mkdirSync(OUT, { recursive: true });
@@ -117,7 +118,7 @@ ${seasonWidget}
 ${guideBox('.')}
 
 <p class="eyebrow">Printable workbook</p>
-<div class="soon"><h3>Kanji of the Japanese Heart, Vol. 1</h3><p>Twenty characters that hold the Japanese way of thinking: 和 (harmony), 間 (the space between), 縁 (the ties that bind us), 侘 and 寂 (wabi-sabi) and more. Each with its story, everyday words, and calligraphy practice grids. 24 pages, US Letter and A4.</p><p><a href="${GUMROAD}">Get the PDF workbook — $9 →</a></p></div>
+<div class="soon"><h3>Kanji of the Japanese Heart, Vol. 1</h3><p>Twenty characters that hold the Japanese way of thinking: 和 (harmony), 間 (the space between), 縁 (the ties that bind us), 侘 and 寂 (wabi-sabi) and more. Each with its story, everyday words, and calligraphy practice grids. 24 pages, US Letter and A4.</p><p><a href="${GUMROAD}" data-goatcounter-click="buy-kanji-vol1">Get the PDF workbook — $9 →</a></p></div>
 
 <p class="eyebrow">Coming soon</p>
 <div class="soon"><h3>47 Prefectures × Seasons × Craft</h3><p>One page for every prefecture: its master crafts, local customs and the best moment of each season to visit. For your second trip, and your third.</p></div>`
@@ -211,7 +212,9 @@ page({
 <li>If something is wrong or out of date, we fix it.</li>
 </ul>
 <h2>Who we are</h2>
-<p>${BRAND} is made by <b>TAKUMI WORKS JAPAN</b>, a small Japanese studio. Our motto: <em>Japanese Craftsmanship for Everyday Life.</em> We write with the help of AI tools, and review everything with care.</p>`
+<p>${BRAND} is made by <b>TAKUMI WORKS JAPAN</b>, a small Japanese studio. Our motto: <em>Japanese Craftsmanship for Everyday Life.</em> We write with the help of AI tools, and review everything with care.</p>
+<h2>Visitor numbers</h2>
+<p>We use <a href="https://www.goatcounter.com/">GoatCounter</a> to count page views and clicks on our product links, so that we know which pages help people. According to GoatCounter, it works without cookies and does not track you with a unique identifier.</p>`
 });
 
 // 404, robots, sitemap
