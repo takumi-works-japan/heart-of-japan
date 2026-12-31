@@ -15,7 +15,7 @@ const BUNDLE = 'https://takumiworksjapan.gumroad.com/l/japan-starter-set';
 // Set to true again when the Instagram account is restored (suspended since 2026-12-26).
 const SHOW_INSTAGRAM = false;
 // Code from Pinterest's "Add HTML tag" (the content="..." value) when the founder claims the site.
-const PINTEREST_VERIFY = '';
+const PINTEREST_VERIFY = '44a24f4722c87b969682ce42ead1d84f';
 
 const signs = JSON.parse(readFileSync(join(SRC, 'data/signs.json'), 'utf8'));
 const seasons = JSON.parse(readFileSync(join(SRC, 'data/seasons.json'), 'utf8'));
