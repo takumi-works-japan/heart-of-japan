@@ -85,6 +85,8 @@ const signCard = (s, root) => `<a class="card" href="${root}/signs/${s.slug}/" d
   <div class="e">${esc(s.en)}</div>
 </a>`;
 
+const JOURNAL = 'https://takumiworksjapan.gumroad.com/l/72-seasons-journal';
+const journalBox = `<div class="soon"><h3>A Year in 72 Seasons</h3><p>A printable journal with a page for each of the 72 microseasons: its name in Japanese, a short note, a question to think about, and room to write or draw. Start on any day, and use it any year. 104 pages, A4 and US Letter.</p><p><a href="${JOURNAL}" data-goatcounter-click="buy-72-journal">Get the printable journal — $9 →</a></p></div>`;
 const bundleBox = `<div class="soon"><h3>Japan Starter Set</h3><p>The Japan Signs Pocket Guide and the Kanji of the Japanese Heart workbook together, for $3 less than buying them one by one.</p><p><a href="${BUNDLE}" data-goatcounter-click="buy-starter-set">Get both PDFs — $12 →</a></p></div>`;
 const guideBox = root => `<div class="soon"><h3>Japan Signs Pocket Guide</h3><p>Going to Japan? Take 30 signs with you, each with its meaning, the reason behind it and what to do, plus 40 more short signs and 30 phrases you can show on your screen. A PDF for your phone that works offline, with A4 and US Letter versions to print.</p><p><a href="${GUIDE}" data-goatcounter-click="buy-guide">Get the pocket guide — $6 →</a></p><p><a href="${root}/assets/japan-signs-free-sample.pdf" data-goatcounter-click="free-sample-pdf">Try the free 8-page sample (PDF) →</a></p></div>`;
 
@@ -112,6 +114,7 @@ page({
 <p>The old Japanese calendar divides the year into 72 seasons of about five days each, each named after a small change in nature.</p>
 ${seasonWidget}
 <p><a href="./seasons/">See all 72 microseasons →</a></p>
+${journalBox}
 
 <p class="eyebrow">Signs &amp; manners</p>
 <h2>Signs you will see in Japan</h2>
@@ -195,6 +198,7 @@ page({
 ${seasonWidget}
 <h2>Why five-day seasons?</h2>
 <div class="heart"><p>The calendar came from China, and in 1685 the astronomer Shibukawa Harumi reworked it to fit Japan's own climate and nature. The names used today come from a version published in 1874.</p><p>Few people live by it now, but it lives on in letters, tea ceremony, Japanese sweets and seasonal food. It is a way of noticing that the world is always changing, a little, every few days.</p></div>
+${journalBox}
 <h2>All 72 microseasons</h2>
 <p class="small">Each season starts when the sun reaches a set point in the sky, so dates shift by a day or so each year. Today's season is highlighted.</p>
 <table class="ko"><thead><tr><th>#</th><th>Name</th><th>Meaning</th></tr></thead><tbody>${rows}</tbody></table>`
