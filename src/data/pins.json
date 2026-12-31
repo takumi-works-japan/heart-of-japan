@@ -1,0 +1,21 @@
+[
+{"slug":"dosoku-genkin","q":"When do you take your shoes off in Japan?","points":["See this sign? Shoes come off here","Step straight up onto the raised floor","Leave shoes neat, toes toward the door"]},
+{"slug":"nirei-nihakushu-ichirei","q":"How to pray at a Japanese shrine","points":["Bow deeply twice","Clap twice, then a quiet moment of thanks","Bow deeply once more"]},
+{"slug":"shokken","q":"How to use a ramen ticket machine in Japan","points":["Pay at the machine before you sit down","Press the button for your dish","Hand your ticket to the staff"]},
+{"slug":"kakeyu","q":"What to do before you get into an onsen","points":["Pour hot water over yourself, feet first","Wash at the shower stations","Keep your towel out of the bath"]},
+{"slug":"moeru-gomi","q":"How to throw away trash in Japan","points":["Read every label before you drop it in","Empty your bottles and cans first","No bin? Take it back to your hotel"]},
+{"slug":"menzei","q":"Tax-free shopping in Japan has changed","points":["Pay the full price with tax first","Bring your actual passport to the shop","Show the goods to customs as you leave"]},
+{"slug":"chozu","q":"How to wash your hands at a Japanese shrine","points":["Rinse your left hand, then your right","Rinse your mouth from your cupped hand","Tilt the ladle to clean the handle"]},
+{"slug":"genkin-nomi","q":"Do you need cash in Japan?","points":["This sign means cash only","Carry some yen, coins too","Put your money on the small tray"]},
+{"slug":"irezumi-okotowari","q":"Visiting an onsen with a tattoo","points":["Check the rules before you go","Some places allow small, covered tattoos","Or book a private bath"]},
+{"slug":"junbichu","q":"Is this restaurant in Japan open?","points":["This sign means not open yet","Many close between lunch and dinner","No curtain outside? Come back later"]},
+{"slug":"yusenseki","q":"Can you sit in priority seats in Japan?","points":["Yes, if the seats are empty","Give yours up when someone needs it","Watch for the red Help Mark tag"]},
+{"slug":"otearai","q":"How to use a restroom in Japan","points":["男 is men, 女 is women","流す is flush, 止 is stop","Only toilet paper goes in the toilet"]},
+{"slug":"escalator-tachidomatte","lines":["エスカレーターでは","歩かず立ち止まって"],"q":"Which side of the escalator in Japan?","points":["Signs ask you to stand still on both sides","Hold the handrail","In a hurry? Take the stairs"]},
+{"slug":"satsuei-kinshi","q":"Where you should not take photos in Japan","points":["Put your camera away at this sign","Not sure? Ask first","Never photograph people without consent"]},
+{"slug":"rojo-kitsuen-kinshi","q":"Can you smoke on the street in Japan?","points":["Not where you see this sign","Look for a smoking area: 喫煙所","Rules and fines differ by city"]},
+{"slug":"josei-senyosha","q":"What is a women‑only car in Japan?","points":["Usually weekday morning rush hours","Check the hours on the platform sign","On by mistake? Move at the next station"]},
+{"slug":"kakekomi-josha","lines":["駆け込み乗車は","おやめください"],"q":"Why you should not run for a train in Japan","points":["Hear the melody? Stop and wait","Never put a bag in closing doors","In big cities, the next one is often close"]},
+{"slug":"kankeisha-igai-tachiiri-kinshi","q":"The sign that means staff only in Japan","points":["Do not go past it, even for a photo","A simple rope means keep out, too","Enjoy the view from the public side"]},
+{"slug":"honjitsu-kashikiri","q":"Why a restaurant in Japan may turn you away","points":["This sign means a private party today","Check if a time is written on it","Try again on another day"]}
+]

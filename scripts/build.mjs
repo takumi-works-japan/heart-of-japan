@@ -1,6 +1,6 @@
 // Builds the static site from src/ into docs/ (served by GitHub Pages).
 // Usage: node scripts/build.mjs
-import { readFileSync, writeFileSync, mkdirSync, rmSync, cpSync, existsSync } from 'node:fs';
+import { readFileSync, writeFileSync, mkdirSync, rmSync, cpSync, existsSync, statSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
@@ -14,6 +14,8 @@ const GUIDE = 'https://takumiworksjapan.gumroad.com/l/japan-signs-guide';
 const BUNDLE = 'https://takumiworksjapan.gumroad.com/l/japan-starter-set';
 // Set to true again when the Instagram account is restored (suspended since 2026-12-26).
 const SHOW_INSTAGRAM = false;
+// Code from Pinterest's "Add HTML tag" (the content="..." value) when the founder claims the site.
+const PINTEREST_VERIFY = '';
 
 const signs = JSON.parse(readFileSync(join(SRC, 'data/signs.json'), 'utf8'));
 const seasons = JSON.parse(readFileSync(join(SRC, 'data/seasons.json'), 'utf8'));
@@ -22,7 +24,13 @@ const bySlug = Object.fromEntries(signs.map(s => [s.slug, s]));
 const esc = s => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 const pages = [];
 
-function page({ path, title, description, body, depth }) {
+// Pinterest pins made by scripts/pins.mjs
+const pinFile = join(ROOT, 'pins/released.json');
+const releasedPins = existsSync(pinFile) ? JSON.parse(readFileSync(pinFile, 'utf8')) : [];
+const pinText = Object.fromEntries(JSON.parse(readFileSync(join(SRC, 'data/pins.json'), 'utf8')).map(p => [p.slug, p]));
+const pinned = new Set(releasedPins.map(p => p.slug));
+
+function page({ path, title, description, body, depth, image }) {
   const root = depth === 0 ? '.' : Array(depth).fill('..').join('/');
   const url = SITE + '/' + path;
   const html = `<!DOCTYPE html>
@@ -38,6 +46,7 @@ function page({ path, title, description, body, depth }) {
 <meta property="og:description" content="${esc(description)}">
 <meta property="og:type" content="website">
 <meta property="og:url" content="${url}">
+${image ? `<meta property="og:image" content="${image}">\n` : ''}${PINTEREST_VERIFY ? `<meta name="p:domain_verify" content="${PINTEREST_VERIFY}">\n` : ''}<link rel="alternate" type="application/rss+xml" title="${BRAND}" href="${SITE}/pins/signs.xml">
 <link rel="stylesheet" href="${root}/assets/style.css">
 <script src="${root}/assets/seasons.js" defer></script>
 <script data-goatcounter="https://heartofjapan.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
@@ -157,7 +166,7 @@ q.addEventListener('input', () => {
 for (const s of signs) {
   const related = (s.related || []).map(r => bySlug[r]).filter(Boolean);
   page({
-    path: `signs/${s.slug}/`, depth: 2,
+    path: `signs/${s.slug}/`, depth: 2, image: pinned.has(s.slug) ? `${SITE}/pins/${s.slug}.png` : '',
     title: `${s.jp} (${s.romaji}) — what this Japanese sign means | ${BRAND}`,
     description: `${s.jp} means "${s.en}". Why this sign is used in Japan, and what to do when you see it.`,
     body: `<p class="crumbs"><a href="../../">Home</a> › <a href="../">Signs &amp; Manners</a> › ${esc(s.jp)}</p>
@@ -224,6 +233,30 @@ page({
 <h2>Visitor numbers</h2>
 <p>We use <a href="https://www.goatcounter.com/">GoatCounter</a> to count page views and clicks on our product links, so that we know which pages help people. According to GoatCounter, it works without cookies and does not track you with a unique identifier.</p>`
 });
+
+// RSS feed for Pinterest's auto-publish: one item per released pin
+mkdirSync(join(OUT, 'pins'), { recursive: true });
+const items = releasedPins.map(r => {
+  const s = bySlug[r.slug], p = pinText[r.slug], link = `${SITE}/signs/${r.slug}/`, png = join(ROOT, 'pins', r.slug + '.png');
+  cpSync(png, join(OUT, 'pins', r.slug + '.png'));
+  return `<item>
+<title>${esc(p.q.replace(/\u2011/g, '-'))}</title>
+<link>${link}</link>
+<guid isPermaLink="true">${link}</guid>
+<pubDate>${new Date(r.date).toUTCString()}</pubDate>
+<description>${esc(`${s.jp} (${s.romaji}) means "${s.en}". ${s.meaning} Read the reason behind it and what to do.`)}</description>
+<enclosure url="${SITE}/pins/${r.slug}.png" length="${statSync(png).size}" type="image/png"/>
+</item>`;
+}).join('\n');
+writeFileSync(join(OUT, 'pins/signs.xml'), `<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"><channel>
+<title>${BRAND}: signs and manners</title>
+<link>${SITE}/</link>
+<description>Japanese signs and manners, and the reasons behind them.</description>
+<language>en</language>
+${items}
+</channel></rss>
+`);
 
 // 404, robots, sitemap
 writeFileSync(join(OUT, '404.html'), `<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Page not found | ${BRAND}</title><link rel="stylesheet" href="/heart-of-japan/assets/style.css"></head><body><main class="wrap"><h1>迷子 — lost?</h1><p>This page does not exist. <a href="/heart-of-japan/">Return to the home page</a>.</p></main></body></html>`);
