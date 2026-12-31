@@ -11,6 +11,7 @@ const SITE = 'https://takumi-works-japan.github.io/heart-of-japan';
 const BRAND = 'The Heart of Japan';
 const GUMROAD = 'https://takumiworksjapan.gumroad.com/l/kanji-heart-vol1';
 const GUIDE = 'https://takumiworksjapan.gumroad.com/l/japan-signs-guide';
+const BUNDLE = 'https://takumiworksjapan.gumroad.com/l/japan-starter-set';
 // Set to true again when the Instagram account is restored (suspended since 2026-12-26).
 const SHOW_INSTAGRAM = false;
 
@@ -84,6 +85,7 @@ const signCard = (s, root) => `<a class="card" href="${root}/signs/${s.slug}/" d
   <div class="e">${esc(s.en)}</div>
 </a>`;
 
+const bundleBox = `<div class="soon"><h3>Japan Starter Set</h3><p>The Japan Signs Pocket Guide and the Kanji of the Japanese Heart workbook together, for $3 less than buying them one by one.</p><p><a href="${BUNDLE}" data-goatcounter-click="buy-starter-set">Get both PDFs — $12 →</a></p></div>`;
 const guideBox = root => `<div class="soon"><h3>Japan Signs Pocket Guide</h3><p>Going to Japan? Take 30 signs with you, each with its meaning, the reason behind it and what to do, plus 40 more short signs and 30 phrases you can show on your screen. A PDF for your phone that works offline, with A4 and US Letter versions to print.</p><p><a href="${GUIDE}" data-goatcounter-click="buy-guide">Get the pocket guide — $6 →</a></p><p><a href="${root}/assets/japan-signs-free-sample.pdf" data-goatcounter-click="free-sample-pdf">Try the free 8-page sample (PDF) →</a></p></div>`;
 
 rmSync(OUT, { recursive: true, force: true });
@@ -119,6 +121,7 @@ ${guideBox('.')}
 
 <p class="eyebrow">Printable workbook</p>
 <div class="soon"><h3>Kanji of the Japanese Heart, Vol. 1</h3><p>Twenty characters that hold the Japanese way of thinking: 和 (harmony), 間 (the space between), 縁 (the ties that bind us), 侘 and 寂 (wabi-sabi) and more. Each with its story, everyday words, and calligraphy practice grids. 24 pages, US Letter and A4.</p><p><a href="${GUMROAD}" data-goatcounter-click="buy-kanji-vol1">Get the PDF workbook — $9 →</a></p></div>
+${bundleBox}
 
 <p class="eyebrow">Coming soon</p>
 <div class="soon"><h3>47 Prefectures × Seasons × Craft</h3><p>One page for every prefecture: its master crafts, local customs and the best moment of each season to visit. For your second trip, and your third.</p></div>`
@@ -136,6 +139,7 @@ page({
 <div class="grid" id="list">${signs.map(s => signCard(s, '..')).join('\n')}</div>
 <p class="empty" id="empty">No sign found yet. We add new signs every week.</p>
 ${guideBox('..')}
+${bundleBox}
 <script>
 const q = document.getElementById('q'), cards = [...document.querySelectorAll('#list .card')], empty = document.getElementById('empty');
 q.addEventListener('input', () => {
